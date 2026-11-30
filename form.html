@@ -20,7 +20,27 @@
 
     <main>
         <form method="get" action="review.html">
+            <label for="productName">Product Name</label>
+            <select name="productName" id="productName" required><option selected disabled>Select a Product...</option> </select>
 
+            <label for="">Overall Rating</label>
+            <input type="radio" id="rating1" name="rating" required>
+            <input type="radio" id="rating2" name="rating" required>
+            <input type="radio" id="rating3" name="rating" required>
+            <input type="radio" id="rating4" name="rating" required>
+            <input type="radio" id="rating5" name="rating" required>
+
+            <label for="">Date of Installation</label>
+            <input type="date" id="installationDate" name="installationDate" required>
+
+            <label for="">Which features did you find useful in the product? (Check all that apply)</label>
+            <input type="checkbox" id="durability" name="features" value="durability">
+            <input type="checkbox" id="easyOfUse" name="features" value="easyOfUse">
+            <input type="checkbox" id="performance" name="features" value="performance">
+            <input type="checkbox" id="design" name="features" value="design">
+
+            <label for="comment">Written Review (Optional)</label>
+            <textarea name="comment" id="comment"></textarea>
         </form>
     </main>
 
