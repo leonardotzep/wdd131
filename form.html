@@ -21,21 +21,33 @@
     <main>
         <form method="get" action="review.html">
             <label for="productName">Product Name</label>
-            <select name="productName" id="productName" required><option selected disabled>Select a Product...</option> </select>
+            <select class="form-label" name="productName" id="productName" required><option selected disabled>Select a Product...</option> </select>
 
-            <label for="">Overall Rating</label>
-            <input type="radio" id="rating1" name="rating" required value="1">
-            <label for="rating1">1</label>
-            <input type="radio" id="rating2" name="rating" required value="2">
-            <label for="rating2">2</label>
-            <input type="radio" id="rating3" name="rating" required value="3">
-            <label for="rating3">3</label>
-            <input type="radio" id="rating4" name="rating" required value="4">
-            <label for="rating4">4</label>
-            <input type="radio" id="rating5" name="rating" required value="5">
-            <label for="rating5">5</label>
+            <label class="form-label" for="">Overall Rating</label>
+            <div class="rating">
+            <div>
+                <label for="rating1">1</label><br>
+                <input type="radio" id="rating1" name="rating" required value="1">
+            </div>
+            <div>
+                <label for="rating2">2</label><br>
+                <input type="radio" id="rating2" name="rating" required value="2">
+            </div>
+            <div>
+                <label for="rating3">3</label><br>
+                <input type="radio" id="rating3" name="rating" required value="3">
+            </div>
+            <div>
+                <label for="rating4">4</label><br>
+                <input type="radio" id="rating4" name="rating" required value="4">
+            </div>
+            <div>
+                <label for="rating5">5</label><br>
+                <input type="radio" id="rating5" name="rating" required value="5">
+            </div>
+            </div>
 
-            <label for="installationDate">Date of Installation</label>
+            <label class="form-label" for="installationDate">Date of Installation</label>
             <input type="date" id="installationDate" name="installationDate" required>
 
             <label for="">Which features did you find useful in the product? (Check all that apply)</label>
