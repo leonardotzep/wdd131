@@ -19,7 +19,7 @@ header {
 }
 header h1 {
     color: var(--light-color);
-    font-size: 15px;
+    font-size: 20px;
 }
 
 /* FORM SECTION */
@@ -32,6 +32,7 @@ form {
 body {
     max-width: 550px;
     margin: 8px auto;
+    font-family: "Roboto", sans-serif;
 }
  
 
@@ -42,16 +43,10 @@ body {
     margin-bottom: 8px;
 }
 
-.rating {
-    display: flex;
-    justify-content: space-around;
-    text-align: center;
-}
 
 select,
 input[type="date"],
-input[type="text"],
-textarea {
+input[type="text"]{
     width: 100%;
     padding: 8px;
     margin-bottom: 10px;
@@ -59,7 +54,46 @@ textarea {
     box-sizing: border-box;
 }
 
-input[type="submit"]{
+/* RADIO - OVERALL RATING */
+input[type="radio"]{
+    margin-right: 5px;
+    transform: scale(1.4);
+}
+
+.rating {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+}
+
+/* CHECKBOX - FEATURES */
+
+input[type="checkbox"]{
+    transform: scale(1.4);
+    margin-right: 8px;
+}
+
+.feature {
+    margin-bottom: 10px;
+}
+
+/* TEXTAREA */
+textarea {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    margin-top: 5px;
+    box-sizing: border-box;
+    height: 120px;
+}
+
+.optional {
+    color: rgb(1, 1, 124);
+    font-size: 14px;
+}
+
+/* SUBMIT BUTTON */
+input[type="submit"] {
     background-color: rgb(234, 230, 230);
     color: black;
     padding: 10px;
@@ -68,11 +102,7 @@ input[type="submit"]{
     font-weight: bold;
     font-size: 16px;
     cursor: pointer;
-}
-
-input[type="radio"]{
-    margin-right: 5px;
-    transform: scale(1.4);
+    width: 100%;
 }
 
 /* FOOTER SECTION */ 

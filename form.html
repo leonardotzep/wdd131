@@ -6,8 +6,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>WDD 131 - Dynamic Web Fundamentals/Product Review Form - Diego Tzep</title>
     <meta name="description"
-        content="WDD131 - Wenpage that consists in to get reviews from customer that use the service or webpage.">
+        content="WDD131 - Webpage that consists in to get reviews from customer that use the service or webpage.">
     <meta name="author" content="Diego Tzep">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
 
     <link rel="stylesheet" href="styles/form.css">
     <script src="scripts/form.js" defer></script>
@@ -20,9 +25,11 @@
 
     <main>
         <form method="get" action="review.html">
+            <!-- PRODUCT NAME -->
             <label class="form-label" for="productName">Product Name</label>
             <select name="productName" id="productName" required><option selected disabled>Select a Product...</option> </select>
 
+            <!-- OVERALL RATING -->
             <label class="form-label">Overall Rating</label>
             <div class="rating">
             <div>
@@ -47,25 +54,38 @@
             </div>
             </div>
 
+            <!-- INSTALLATION DATE -->
             <label class="form-label" for="installationDate">Date of Installation</label>
             <input type="date" id="installationDate" name="installationDate" required>
 
+            <!-- FEATURES -->
             <label class="form-label">Which features did you find useful in the product? (Check all that apply)</label>
-            <input type="checkbox" id="durability" name="features" value="durability">
-            <label for="durability">Durability</label>
-            <input type="checkbox" id="easeOfUse" name="features" value="easeOfUse">
-            <label for="easeOfUse">Ease of Use</label>
-            <input type="checkbox" id="performance" name="features" value="performance">
-            <label for="performance">Performance</label>
+            <div class="feature">
+                <input type="checkbox" id="durability" name="features" value="durability">
+                <label for="durability">Durability</label>
+            </div>
+            <div class="feature">
+                <input type="checkbox" id="easeOfUse" name="features" value="easeOfUse">
+                <label for="easeOfUse">Ease of Use</label>
+            </div>
+            <div class="feature">
+                <input type="checkbox" id="performance" name="features" value="performance">
+                <label for="performance">Performance</label>
+            </div>
+            <div class="feature">
             <input type="checkbox" id="design" name="features" value="design">
             <label for="design">Design</label>
+            </div>
 
-            <label class="form-label" for="comment">Written Review (Optional)</label>
+            <!-- WRITTEN REVIEW -->
+            <label class="form-label" for="comment">Written Review <span class="optional">(Optional)</span></label>
             <textarea name="comment" id="comment"></textarea>
 
-            <label class="form-label" for="userName">Your Name (Optional)</label>
+            <!-- YOUR NAME -->
+            <label class="form-label" for="userName">Your Name <span class="optional">(Optional)</span></label>
             <input type="text" id="userName" name="userName">
 
+            <!-- SUBMIT BUTTON -->
             <input type="submit" value="Post Review">
         </form>
     </main>
