@@ -18,8 +18,6 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="styles/project.css">
 </head>
 
 <body>
@@ -28,12 +26,11 @@
         <nav>
             <a href="index.html">Home</a>
             <a href="destinations.html">Destination</a>
-            <a href="culture.html">culture</a>
+            <a href="culture.html">Culture</a>
         </nav>
     </header>
 
     <main>
-        <h1>TOURIST ATTRACTIONS IN GUATEMALA</h1>
         <section class="hero">
             <picture>
                 <source 
@@ -44,30 +41,60 @@
             </picture>
         </section>
 
+
         <section class="welcome">
             <h2>Welcome</h2>
-            <p>Guatemala is a known for its rich culture. ancient Mayan heritage and diverse tourist atractions. Here we will help you explore destination, traditions, and languages spoken in the country.</p>
+            <p>Guatemala is known for its rich culture. Ancient Mayan heritage and diverse tourist attractions. Here we will help you explore destination, traditions, and languages spoken throughout the country.</p>
         </section>
 
+        <!-- DESTINATION SECTION -->
         <section class="destination">
-            <h2>Tourist Atractions</h2>
-            <p>Explore some of Guatemala's most famous and beautifull destinations along with its culture</p>
+            <h2>Tourist Attractions</h2>
+            <p>Explore some of Guatemala's most famous and beautiful destinations along with its culture</p>
             <img src="images/antigua-gt.webp" alt="Antigua Guatemala" loading="lazy">
         </section>
+        <!-- CULTURE SECTION -->
         <section class="culture">
             <h2>Culture</h2>
             <p>Guatemala's culture is a vibrant blend of Mayan heritage, reflected in its colorful festivals, traditional clothing, music and customs.</p>
             <img src="images/culture.webp" alt="Kite in Guatemala" loading="lazy">
         </section>
+        <!-- LANGUAGE SECTION -->
         <section class="language">
-            <h2>Languagues</h2>
-            <p>Guatemala is home to Spanish and more Mayan languages, reflecting the country's rich cultural diversity and indigenoys heritage</p>
+            <h2>Languages</h2>
+            <p>Guatemala is home to Spanish and more Mayan languages, reflecting the country's rich cultural diversity and indigenous heritage</p>
             <img src="images/mayan-elderly.jpg" alt="Mayan elderly woman" loading="lazy">
+        </section>
+
+        <!-- FORM SECTION -->
+        <section class="contact">
+            <form method="get" action="#">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="interest">Interest selection</label>
+            <select name="interest" id="interest">
+                <option value="">Select an option</option>
+                <option value="attraction">Tourist attraction</option>
+                <option value="culture">Culture</option>
+                <option value="language">Language</option>
+            </select>
+
+            <label for="message">Message <span>(optional)</span></label>
+            <textarea name="message" id="message" rows="3"></textarea>
+
+            <input type="submit" value="Send Message">
+        </form>
         </section>
     </main>
 
     <footer>
+        <p>&copy; <span id="currentYear"></span> | Diego Tzep | Guatemala</p>
+        <p id="lastModified"></p>
+        <a href="references.html">References</a>
     </footer>
 </body>
-
 </html>
