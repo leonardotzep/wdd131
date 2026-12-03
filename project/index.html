@@ -7,6 +7,7 @@
     <meta name="author" content="Diego Tzep">
     <meta name="description" content="Project of a website talking about tourism in Guatemala">
     <title>Website Tourism in Guatemala</title>
+    <link rel="stylesheet" href="styles/index.css">
 
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -32,22 +33,36 @@
     </header>
 
     <main>
+        <h1>TOURIST ATTRACTIONS IN GUATEMALA</h1>
         <section class="hero">
-            <img src="images/champ.webp" alt="Champey place">
+            <picture>
+                <source 
+                media="(max-width: 768px)"
+                srcset="images/champ-mobile.webp">
+
+                <img src="images/champ.webp" alt="Champey place">
+            </picture>
         </section>
+
         <section class="welcome">
             <h2>Welcome</h2>
             <p>Guatemala is a known for its rich culture. ancient Mayan heritage and diverse tourist atractions. Here we will help you explore destination, traditions, and languages spoken in the country.</p>
         </section>
 
-        <section>
+        <section class="destination">
             <h2>Tourist Atractions</h2>
+            <p>Explore some of Guatemala's most famous and beautifull destinations along with its culture</p>
+            <img src="images/antigua-gt.webp" alt="Antigua Guatemala" loading="lazy">
         </section>
-        <section>
+        <section class="culture">
             <h2>Culture</h2>
+            <p>Guatemala's culture is a vibrant blend of Mayan heritage, reflected in its colorful festivals, traditional clothing, music and customs.</p>
+            <img src="images/culture.webp" alt="Kite in Guatemala" loading="lazy">
         </section>
-        <section>
+        <section class="language">
             <h2>Languagues</h2>
+            <p>Guatemala is home to Spanish and more Mayan languages, reflecting the country's rich cultural diversity and indigenoys heritage</p>
+            <img src="images/mayan-elderly.jpg" alt="Mayan elderly woman" loading="lazy">
         </section>
     </main>
 
