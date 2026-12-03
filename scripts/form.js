@@ -32,12 +32,24 @@ const products = [
 ]
 const productSelect = document.getElementById("productName");
 
-products.forEach(product => {
-    const option = document.createElement("option");
-    option.textContent = product.name;
-    option.value = product.id;
-    productSelect.appendChild(option);
-});
+if (productSelect) {
+
+    products.forEach(product => {
+
+        const option = document.createElement("option");
+
+        option.textContent = product.name;
+
+        option.value = product.id;
+
+        productSelect.appendChild(option);
+
+    });
+
+}
+
+
+
 
 let reviewCount = localStorage.getItem("reviewCount");
 
@@ -47,3 +59,4 @@ if (reviewCount == null) {
 
 reviewCount = Number(reviewCount) + 1;
 localStorage.setItem("reviewCount", reviewCount);
+document.getElementById("reviewCount").textContent = reviewCount;
