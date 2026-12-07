@@ -1,36 +1,172 @@
 * {
-    margin: 0;
-    padding: 0;
+    margin: 0px;
+    padding: 0px;
 }
 
 body {
     font-family: "Roboto", sans-serif;
+    background-color: #6b97c02e;
 }
+
+
+/* NAVIGATION SECTION */ 
+nav {
+     font-size: 16px;
+     background: #0c69c0;
+     border: none;
+     color: black;
+     margin-left: auto;
+     padding: 20px;
+ }
+
+ nav ul {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+
+    list-style: none;
+    margin: 0;
+    padding: 0;
+ }
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+    padding: 0.5rem;
+}
+
+ nav a:hover {
+     background-color: #fff;
+     color: purple;
+     padding: 8px;
+     border-radius: 4px;
+ }
+
 
 /* INDEX HTML */
 .hero img {
     width: 100%;
     height: auto;
-    display: block;
+}
+
+main {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.destination h2 {
+    margin-top: 2rem;
+}
+
+.destination,
+.culture,
+.language {
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+}
+
+.destination h2,
+.culture h2,
+.language h2 {
+    font-size: 22px;
+}
+
+.destination p,
+.culture p,
+.language p {
+    margin-bottom: 15px;
 }
 
 .destination img {
     width: 100%;
-    height: auto;
+    max-width: 325px;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+    border-radius: 8px;
 }
-
 .culture img {
     width: 100%;
-    height: auto;
+    max-width: 325px;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+    border-radius: 8px
+}
+.language img {
+    width: 100%;
+    max-width: 325px;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+    border-radius: 8px
 }
 
-.language image {
-    width: 100%;
-    height: auto;
-}
 
 /* DESTINATIONS HTML*/
-.pictures img {
-    width: 50%;
-    height: auto;
+main h2 {
+    margin-top: 1rem;
+    margin-bottom: 1rem;
 }
+
+.pictures p {
+    margin-bottom: 12px;
+    color: black;
+    font-weight: lighter;
+}
+
+.pictures img {
+    width: 100%;
+    max-width: 325px;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+    border-radius: 8px
+}
+
+.pictures {
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+figure {
+    margin: 1rem auto;
+    color: #0c69c0;
+    font-weight: bold;
+}
+
+figcaption {
+    font-size: 20px;
+    margin-top: 8px;
+}
+
+/* CULTURE HTML*/
+/* Same code as previous one */
+
+
+/* LANGUAGE HTML*/
+.language-card p {
+    color: black;
+}
+
+.language-card h3 {
+    margin: 0.5rem auto;
+    margin-top: 30px;
+    color: #0c69c0;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+
+/* REFERENCES HTML*/
+ul {
+     list-style: none;
+     margin: 10px;
+     padding: 10px;
+ }
