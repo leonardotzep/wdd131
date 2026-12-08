@@ -1,29 +1,51 @@
+:root {
+    --primary-color: #0c69c0;
+    --secondary-color: #6b97c02e;
+    --accent-color: #00417e89;
+    --dark-color: #333;
+
+    --heading-font: "Roboto Slab", serif;
+    --body-font: "Roboto", sans-serif;
+}
+
 * {
     margin: 0px;
     padding: 0px;
+    box-sizing: border-box;
 }
 
 body {
     font-family: "Roboto", sans-serif;
-    background-color: #6b97c02e;
+    background-color: var(--secondary-color);
 }
 
+header,
+main,
+footer {
+    max-width: 850px;
+    margin: 0 auto;
+}
 
 /* NAVIGATION SECTION */ 
 nav {
-     font-size: 16px;
-     background: #0c69c0;
-     border: none;
-     color: black;
-     margin-left: auto;
-     padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: var(--primary-color);
+    padding: 20px;
+    border-radius: 5px;
  }
 
- nav ul {
+ nav img {
+    width: 120px;
+    height: auto;
+ }
+
+ nav ul{
     display: flex;
     justify-content: space-between;
     gap: 16px;
-
     list-style: none;
     margin: 0;
     padding: 0;
@@ -38,21 +60,58 @@ nav a {
 
  nav a:hover {
      background-color: #fff;
-     color: purple;
+     color: var(--dark-color);
      padding: 8px;
      border-radius: 4px;
  }
 
 
 /* INDEX HTML */
+.hero {
+    position: relative;
+}
+
+.hero h1 {
+    position: absolute;
+    top: 25px;
+    width: 100%;
+    text-align: center;
+    color: #fff;
+    background-color: var(--accent-color);
+    padding: 1rem 0;
+    margin: 0;
+}
+
+.hero-text {
+    position: absolute;
+    bottom: 1rem;
+    right: 1rem;
+
+    text-align: center;
+    width: 80%;        /* Update it in PC screen */ 
+    max-width: 600px;
+    z-index: 1;
+    background-color: #ffffff89;
+    border-radius: 8px;
+}
+
+.hero-text h2 {
+    display: inline-block;
+    background-color: #ffffff8c;
+
+    padding: 0.5rem 0.5rem;
+    border-radius: 6px;
+}
+
 .hero img {
+    display: block;
     width: 100%;
     height: auto;
 }
 
 main {
     text-align: center;
-    max-width: 800px;
+    max-width: 850px; /*     update it in large screen         */
     margin: 0 auto;
 }
 
@@ -87,6 +146,7 @@ main {
     display: block;
     margin: 0 auto;
     border-radius: 8px;
+    box-shadow: 0 12px 12px rgba(0, 0, 0, 0.2);
 }
 .culture img {
     width: 100%;
@@ -95,7 +155,8 @@ main {
     object-fit: cover;
     display: block;
     margin: 0 auto;
-    border-radius: 8px
+    border-radius: 8px;
+    box-shadow: 0 12px 12px rgba(0, 0, 0, 0.2);
 }
 .language img {
     width: 100%;
@@ -104,9 +165,46 @@ main {
     object-fit: cover;
     display: block;
     margin: 0 auto;
-    border-radius: 8px
+    border-radius: 8px;
+    box-shadow: 0 12px 12px rgba(0, 0, 0, 0.2);
 }
 
+/* FORM SECTION */
+.contact form {
+    padding: 2rem;
+
+}
+ .contact label{
+    display: block;
+    text-align: left;
+    margin-top: 8px;
+    margin-bottom: 5px;
+    font-weight: bold;
+ }
+
+ .contact input, .contact select, .contact textarea {
+    width: 70%;                      /* UPDATE IN PC SCREEN */ 
+    padding: 10px;
+    border: 1px solid var(--dark-color);
+    border-radius: 8px;
+ }
+
+ input[type="submit"]{
+     background-color: rgb(234, 230, 230);
+     padding: 10px;
+     border: 1px solid var(--dark-color);
+     border-radius: 5px;
+     font-weight: bold;
+     font-size: 16px;
+     cursor: pointer;
+     width: 70%;                        /* UPDATE IN PC SCREEN */
+ }
+
+ .optional {
+     color: rgb(1, 1, 124);
+     font-size: 14px;
+     font-weight: 600;
+ }
 
 /* DESTINATIONS HTML*/
 main h2 {
@@ -116,7 +214,7 @@ main h2 {
 
 .pictures p {
     margin-bottom: 12px;
-    color: black;
+    color: var(--dark-color);
     font-weight: lighter;
 }
 
@@ -127,7 +225,8 @@ main h2 {
     object-fit: cover;
     display: block;
     margin: 0 auto;
-    border-radius: 8px
+    border-radius: 8px;
+    box-shadow: 0 12px 12px rgba(0, 0, 0, 0.2);
 }
 
 .pictures {
@@ -137,7 +236,7 @@ main h2 {
 
 figure {
     margin: 1rem auto;
-    color: #0c69c0;
+    color: var(--primary-color);
     font-weight: bold;
 }
 
@@ -152,13 +251,13 @@ figcaption {
 
 /* LANGUAGE HTML*/
 .language-card p {
-    color: black;
+    color: var(--dark-color);
 }
 
 .language-card h3 {
     margin: 0.5rem auto;
     margin-top: 30px;
-    color: #0c69c0;
+    color: var(--primary-color);
     font-weight: bold;
     font-size: 20px;
 }
