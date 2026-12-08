@@ -6,6 +6,24 @@
         margin: 0 auto;
     }
 
+    nav img {
+        width: 140px;
+        height: auto;
+    }
+
+    nav a {
+        font-size: 24px;
+    }
+
+
+        /* INDEX HTML*/
+    .hero-text {
+        position: absolute;
+        bottom: 3rem;
+        right: 2rem;
+        width: 95%;
+    }
+    
     .cards {
         display: grid;
         grid-template-columns: repeat(3, 1fr);
@@ -24,5 +42,25 @@
         padding: 1rem;
         box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
         margin-top: 1rem;
+    }
+
+        /* INDEX HTML*/
+    .pictures {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1rem;
+        margin-top: 2rem;
+    }
+
+    .pictures figure{
+        border-radius: 8px;
+        padding: 1rem;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    }
+
+        /* INDEX HTML*/
+    .language-card p {
+        padding: 1.5rem;
+        margin: 16px;
     }
 }
