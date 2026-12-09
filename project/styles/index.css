@@ -135,27 +135,7 @@ main {
     margin-bottom: 15px;
 }
 
-.destination img {
-    width: 100%;
-    max-width: 325px;
-    height: 200px;
-    object-fit: cover;
-    display: block;
-    margin: 0 auto;
-    border-radius: 8px;
-    box-shadow: 0 12px 12px rgba(0, 0, 0, 0.2);
-}
-.culture img {
-    width: 100%;
-    max-width: 325px;
-    height: 200px;
-    object-fit: cover;
-    display: block;
-    margin: 0 auto;
-    border-radius: 8px;
-    box-shadow: 0 12px 12px rgba(0, 0, 0, 0.2);
-}
-.language img {
+.destination img, .culture img, .language img {
     width: 100%;
     max-width: 325px;
     height: 200px;
@@ -257,8 +237,6 @@ figcaption {
 /* LANGUAGE HTML*/
 .language-card p {
     color: var(--dark-color);
-    padding: 8px;
-    margin: 8px;
 }
 
 .language-card h3 {
@@ -280,6 +258,12 @@ ul {
     padding: 12px;
     padding-top: 0;
     margin: 1rem;
+ }
+
+ main ul {
+     display: flex;
+     flex-direction: column;
+     gap: 0.75rem;
  }
 
  /* FOOTER */
