@@ -16,3 +16,10 @@ closeButton.addEventListener("click", () => {
     menu.classList.remove("open");
     menuButton.classList.remove("hidden");
 });
+
+window.addEventListener("resize", () => {
+    if (window.innerWidth >= 750) {
+        menu.classList.remove("open");
+        menuButton.classList.remove("hidden");
+    }
+});

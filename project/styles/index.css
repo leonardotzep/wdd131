@@ -31,6 +31,7 @@ nav {
     display: flex;
     align-items: center;
     justify-content: space-between;
+    position: relative;
 
     background: var(--primary-color);
     padding: 20px;
@@ -61,7 +62,6 @@ nav a {
      padding: 8px;
      border-radius: 4px;
  }
-
 
 /* INDEX HTML */
 .hero {
@@ -167,9 +167,12 @@ main {
 }
 
 /* FORM SECTION */
+.contact {
+    margin-bottom: 1rem;
+}
+
 .contact form {
     padding: 2rem;
-
 }
  .contact label{
     display: block;
@@ -324,13 +327,28 @@ ul {
     display: flex;
     flex-direction: column;
     gap: 1rem;
-    margin-top: 1rem;
     background-color: #fff;
+
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 200px;
+    z-index: 1000;
+    box-shadow: 0 12px 12px rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
  }
 
  #menu.open a{
     color: var(--dark-color);
     text-decoration: none;
+    display: block;
+    font-size: 17px;
+    font-weight: 500;
+ }
+
+ #menu.open a:hover{
+    background-color: var(--secondary-color);
+    border-radius: 2px;
  }
 
  /* POSITION OF X */ 
@@ -346,7 +364,3 @@ ul {
     cursor: pointer;
  }
 
- #menu.open a {
-    color: var(--dark-color);
-    text-decoration: none;
- }

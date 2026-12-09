@@ -17,7 +17,12 @@
     }
 
     nav a {
-        font-size: 24px;
+        font-size: 22px;
+        font-weight: 500;
+    }
+
+    #menuButton, .close-item{
+        display: none;
     }
 
 
